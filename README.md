@@ -1,17 +1,26 @@
-# resume_builder_app
+# Resume Builder App
 
-A new Flutter project build for creating resumes.
+A clean and efficient Flutter application that helps users create professional resumes directly from their phones. The app allows users to input their details across various sections and instantly export the final resume as a PDF.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- **Comprehensive Sections:** Easily add your Profile, Summary, Experience, Education, Projects, Certifications, Skills, and Languages.
+- **Dynamic Data Handling:** Add, edit, or delete individual items (like multiple projects or past jobs) seamlessly.
+- **Save & Manage Resumes:** Create and save multiple resumes on your device.
+- **PDF Export:** Generate a well-formatted, PDF version of your resume and download or share it directly.
+- **Clean code:** Built with a modular approach using Riverpod for predictable and scalable state management.
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Framework:** Flutter
+- **State Management:** Riverpod
+- **PDF Generation:** `pdf` & `printing` packages
+- **ID Generation:** `uuid`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
+
+To run this project locally, follow these steps:
+
+1. Clone the repository:
+   ```bash
+git clone [https://github.com/Gaurav-Magarde/resume-builder-app.git]
